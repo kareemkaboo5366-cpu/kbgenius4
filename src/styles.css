@@ -1,0 +1,71 @@
+@import "tailwindcss" source("../");
+
+body {
+  @apply m-0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  direction: rtl;
+  text-align: right;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+}
+
+.card-hover {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.subject-card-1 { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+.subject-card-2 { background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); }
+.subject-card-3 { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); }
+.subject-card-4 { background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); }
+.subject-card-5 { background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); }
+
+.whatsapp-banner {
+  background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+}
+
+.telegram-banner {
+  background: linear-gradient(135deg, #2AABEE 0%, #1d7dc4 100%);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+  animation: fadeIn 0.5s ease forwards;
+}
+
+.quiz-option {
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.quiz-option:hover:not(.correct):not(.incorrect) {
+  transform: translateX(-4px);
+  background: #f3f0ff;
+}
+
+.quiz-option.correct {
+  background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%) !important;
+  color: white;
+}
+
+.quiz-option.incorrect {
+  background: linear-gradient(135deg, #f5576c 0%, #f093fb 100%) !important;
+  color: white;
+}
+
+.quiz-option.selected:not(.correct):not(.incorrect) {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
